@@ -1,0 +1,342 @@
+[
+  {
+  "id": "1",
+  "translations": {
+    "afrikaans": "Alles het begin toe God die hemel en die aarde gemaak het.",
+    "dutch": "In het begin maakte God de hemel en de aarde.",
+    "xhosa": "Ekuqaleni uThixo wayephezu kwezulu nehlabathi.",
+    "icelandic": "Í upphafi skapaði Guð himin og jörð.",
+    "german": "Am Anfang schuf Gott Himmel und Erde.",
+    "tsonga": "Eku sunguleni Xikwembu xi tumbuluxile tilo ni misava."
+  }
+},
+  {
+  "id": "2",
+  "translations": {
+    "afrikaans": "Daar was niks op die aarde nie, niemand kon daar woon nie. Daar was net 'n groot see, en dit was baie donker. Die Gees van God het oor die water beweeg soos 'n sterk wind.",
+    "dutch": "De aarde was helemaal leeg. Er was nog niets. De aarde was bedekt met water en het was er helemaal donker. De Geest van God waaide over het diepe water.",
+    "xhosa": "Umhlaba wawusenyanyeni, ungento; Kwabakho ubumnyama phezu konogumbe womhlaba kwaye uMoya kaThixo wawuhamba phezu kwamanzi.",
+    "icelandic": "Jörðin var þá auð og tóm. Myrkur grúfði yfir djúpinu en andi Guðs sveif yfir vötnunum.",
+    "german": "Und die Erde war wüst und leer, und es war finster auf der Tiefe; und der Geist Gottes schwebte auf dem Wasser.",
+    "tsonga": "Misava a yi nga ri na xivumbeko, a yi nga ri na nchumu, kambe munyama a wu funengeta xibakabaka; Moya wa Xikwembu a wu hungela ehenhla ka mati."
+  }
+},
+  {
+  "id": "3",
+  "translations": {
+    "afrikaans": "God het gesê: 'Daar moet lig wees'. En toe was daar lig.",
+    "dutch": "En God zei: 'Ik wil dat er licht is!' Toen was er licht.",
+    "xhosa": "Wathi uThixo, Makubekho ukukhanya, kwabakho ukukhanya.",
+    "icelandic": "Þá sagði Guð: „Verði ljós.“ Og það varð ljós.",
+    "german": "Und Gott sprach: Es werde Licht! und es ward Licht.",
+    "tsonga": "Kutani Xikwembu xi ku: “Ku vonakala a ku ve kona!” Ku vonakala ku va kona!"
+  }
+},
+  {
+  "id": "4",
+  "translations": {
+    "afrikaans": "God het gesien die lig is goed. Hy het die lig en die donker van mekaar geskei.",
+    "dutch": "En God zag dat het licht goed was. God scheidde licht en donker van elkaar.",
+    "xhosa": "Wakubona ke uThixo ukukhanya ukuba kulungile, wahlula uThixo phakathi kokukhanya nobumnyama.",
+    "icelandic": "Guð sá að ljósið var gott og Guð greindi ljósið frá myrkrinu.",
+    "german": "Und Gott sah, daß das Licht gut war. Da schied Gott das Licht von der Finsternis",
+    "tsonga": "Kutani Xikwembu xi vona leswaku ku vonakala ku sasekile. Xikwembu xi hambanyisa ku vonakala ni munyama."
+  }
+},
+  {
+  "id": "5",
+  "translations": {
+    "afrikaans": "God het die lig 'dag' genoem en Hy het die donker 'nag' genoem. Dit het aand geword en daarna het dit oggend geword. Dit was die eerste dag.",
+    "dutch": "Het licht noemde Hij 'dag' en het donker noemde Hij 'nacht'. Toen werd het avond en weer ochtend: de eerste dag was voorbij.",
+    "xhosa": "Wathi uThixo ukukhanya yiMini, wathi ubumnyama bubusuku. Kwabakho ke ubusuku, kwasa. Yayilusuku lokuqala.",
+    "icelandic": "Guð nefndi ljósið dag en myrkrið nótt. Það varð kvöld og það varð morgunn, hinn fyrsti dagur.",
+    "german": "und nannte das Licht Tag und die Finsternis Nacht. Da ward aus Abend und Morgen der erste Tag.Und Gott sprach: Es werde eine Feste zwischen den Wassern, und die sei ein Unterschied zwischen den Wassern.",
+    "tsonga": "Xikwembu xi thya ku vonakala nhlekanhi, ni munyama xi ku, i vusiku. Kutani ku va madyambu, ku va nimixo, ri va siku ro rhanga."
+  }
+},
+  {
+  "id": "6",
+  "translations": {
+    "afrikaans": "God het gesê: 'Daar moet 'n hemeldak wees, die lug daarbo, en dit moet die water wat bo is, skei van die water wat onder is.'",
+    "dutch": "En God zei: 'Ik wil dat al het water zich in tweeën verdeelt.'",
+    "xhosa": "Wathi uThixo, Makubekho ithuba phakathi kwamanzi, ube ngukwahlula amanzi esibhakabhakeni.",
+    "icelandic": "Þá sagði Guð: „Verði festing milli vatnanna og hún greini vötn frá vötnum.“",
+    "german": "Und Gott sprach: Es werde eine Feste zwischen den Wassern, und die sei ein Unterschied zwischen den Wassern.",
+    "tsonga": "Kutani Xikwembu xi ku: “Mpfhuka a wu ve kona exikarhi ka mati, wu hambanyisa mati ni mati.”"
+  }
+},
+  {
+  "id": "7",
+  "translations": {
+    "afrikaans": "Dit het toe gebeur. God het die hemeldak gemaak en Hy het die water onder die dak geskei van die water bo die dak.",
+    "dutch": "Toen verdeelde het water zich in water boven in de lucht en water beneden op de aarde. Zo gebeurde wat Hij zei.",
+    "xhosa": "uThixo wenza isithuba, wawahlula amanzi angaphantsi kwaloo ndawo kumanzi angaphezu kwawo.",
+    "icelandic": "Þá gerði Guð festinguna. Skildi hún milli vatnanna sem voru undir festingunni og vatnanna sem voru yfir festingunni. Og það varð svo.",
+    "german": "Da machte Gott die Feste und schied das Wasser unter der Feste von dem Wasser über der Feste. Und es geschah also.",
+    "tsonga": "Xikwembu xi endla mpfhuka, xi hambanyisa mati ya le hansi ka mpfhuka, ni mati ya le henhla ka mpfhuka. Kutani swi va tano."
+  }
+},
+  {
+  "id": "8",
+  "translations": {
+    "afrikaans": "God het die ronde dak 'hemel' genoem. Dit het aand geword en daarna het dit oggend geword. Dit was die tweede dag.",
+    "dutch": "Het bovenste deel noemde Hij 'hemel'. Toen werd het avond en weer ochtend: de tweede dag was voorbij.",
+    "xhosa": "Wawabiza uThixo amazulu, kwahlwa, kwasa ke ngowesibini umhla.",
+    "icelandic": "Og Guð nefndi festinguna himin Það varð kvöld og það varð morgunn, hinn annar dagur.",
+    "german": "Und Gott nannte die Feste Himmel. Da ward aus Abend und Morgen der andere Tag.",
+    "tsonga": "Xikwembu xi thya mpfhuka tilo. Kutani ku va madyambu, ku va nimixo, ri va siku ra vumbirhi."
+  }
+},
+  {
+  "id": "9",
+  "translations": {
+    "afrikaans": "God het gesê: 'Die water onder die hemel moet bymekaarkom op een plek, sodat daar ook grond kan wees.' Dit het toe gebeur.",
+    "dutch": "En God zei: 'Ik wil dat het water beneden op de aarde naar één plek stroomt, zodat er ook droge grond tevoorschijn komt.' Wat Hij zei, gebeurde.",
+    "xhosa": "Wathi uThixo, Amanzi angaphantsi kwamazulu makahlanganiselwe ndaweni-nye, kubonakale okomileyo. Kwaye kwenzeka.",
+    "icelandic": "Þá sagði Guð: „Vötnin undir himninum safnist saman í einn stað og þurrlendið komi í ljós.“ Og það varð svo.",
+    "german": "Und Gott sprach: Es sammle sich das Wasser unter dem Himmel an besondere Örter, daß man das Trockene sehe. Und es geschah also.",
+    "tsonga": "Kutani Xikwembu xi ku: “Mati lama nga ehansi ka tilo a ma hlengeletane exivandleni xi ri xin'we, ku va ku humelela laha ku omeke.” Kutani swi va tano."
+  }
+},
+  {
+  "id": "10",
+  "translations": {
+    "afrikaans": "God het die grond 'aarde' genoem en Hy het die water 'see' genoem. God het gesien dit is goed.",
+    "dutch": "De droge grond noemde Hij 'aarde' en het samengestroomde water noemde Hij 'zee'. En God zag dat het goed was.",
+    "xhosa": "Umhlaba owomileyo uthi ngumhlaba; yaye indibano yamanzi walubiza ulwandle, yaye uThixo wabona ukuba kulungile.",
+    "icelandic": "Guð nefndi þurrlendið jörð og safn vatnanna nefndi hann haf. Og Guð sá að það var gott.",
+    "german": "Und Gott nannte das Trockene Erde, und die Sammlung der Wasser nannte er Meer. Und Gott sah, daß es gut war.",
+    "tsonga": "Xikwembu xi thya laha ku omeke misava, ni ku hlengeletiwa ka mati, xi ku i malwandle. Xikwembu xi vona leswaku swi sasekile."
+  }
+},
+  {
+  "id": "11",
+  "translations": {
+    "afrikaans": "God het gesê: 'Daar moet plante op die aarde groei – groen plante wat saad dra, en bome wat vrugte dra en wat saad in die vrugte dra.' Dit het toe gebeur.",
+    "dutch": "En God zei: 'Ik wil dat er uit de aarde gras en allerlei planten en bomen ontstaan. Planten die zaden maken en bomen waar vruchten aan groeien. Alle soorten bomen moeten hun eigen soort vruchten krijgen met zaad er in.' Wat Hij zei, gebeurde.",
+    "xhosa": "Wathi uThixo, Umhlaba mawuphume uhlaza, nemifuno evelisa imbewu, nemithi eyenza iziqhamo ngohlobo lwayo, embewu ikuyo, emhlabeni. Kwaye kwenzeka.",
+    "icelandic": "Þá sagði Guð: „Jörðin láti gróður af sér spretta, sáðjurtir og aldintré af öllum tegundum jarðar sem bera ávöxt með sæði.“ Og það varð svo.",
+    "german": "Und Gott sprach: Es lasse die Erde aufgehen Gras und Kraut, das sich besame, und fruchtbare Bäume, da ein jeglicher nach seiner Art Frucht trage und habe seinen eigenen Samen bei sich selbst auf Erden. Und es geschah also.",
+    "tsonga": "Xikwembu xi ku: “Misava a yi mirise byanyi, ni matsavu lama vekaka mbewu, ni mirhi leyi nga ni mihandzu, leyi tswalaka vana lava nga ni timbewu ta vona, hi tinxaka ta yona ehenhla ka misava.” Kutani swi va tano."
+  }
+},
+  {
+  "id": "12",
+  "translations": {
+    "afrikaans": "Daar het plante op die aarde gegroei – groen plante wat hulle eie saad dra, en bome wat hulle eie saad in die vrugte dra. God het gesien dit is goed.",
+    "dutch": "Er begon gras op de aarde te groeien en er ontstonden allerlei planten. Elke soort had zijn eigen soort zaad. En de bomen hadden allemaal hun eigen soort vruchten met zaad er in.",
+    "xhosa": "Umhlaba waphuma uhlaza, nemifuno evelisa imbewu ngohlobo lwayo, nemithi eyenza iziqhamo, embewu yayo ngohlobo lwayo. Wabona uThixo ukuba kulungile.",
+    "icelandic": "Jörðin lét gróður af sér spretta, alls kyns sáðjurtir og aldintré af öllum tegundum sem bera ávöxt með fræi. Og Guð sá að það var gott.",
+    "german": "Und die Erde ließ aufgehen Gras und Kraut, das sich besamte, ein jegliches nach seiner Art, und Bäume, die da Frucht trugen und ihren eigenen Samen bei sich selbst hatten, ein jeglicher nach seiner Art. Und Gott sah, daß es gut war.",
+    "tsonga": "Misava yi mirisa mabyanyi, ni matsavu lama vekaka timbewu hi tinxaka ta wona, ni mirhi leyi tswalaka mihandzu leyi nga ni timbewu ta yona eka yona hi tinxaka ta yona. Xikwembu xi vona leswaku swi sasekile."
+  }
+},
+  {
+  "id": "13",
+  "translations": {
+    "afrikaans": "Dit het aand geword en daarna het dit oggend geword. Dit was die derde dag.",
+    "dutch": "En God zag dat het goed was. Toen werd het avond en weer ochtend: de derde dag was voorbij.",
+    "xhosa": "Kwahlwa, kwasa ke ngomhla wesithathu.",
+    "icelandic": "Það varð kvöld og það varð morgunn, hinn þriðji dagur.",
+    "german": "Da ward aus Abend und Morgen der dritte Tag.",
+    "tsonga": "Kutani ku va madyambu, ku va nimixo, ri va siku ra vunharhu."
+  }
+},
+  {
+  "id": "14",
+  "translations": {
+    "afrikaans": "God het gesê: 'Daar moet ligte in die hemeldak wees. Die ligte moet dag en nag van mekaar skei. Die ligte moet tekens wees wat wys watter tyd dit is en wanneer die dae en die jare begin en wanneer hulle eindig.",
+    "dutch": "En God zei: 'Ik wil dat er lichten aan de hemel komen. Die zullen verschil maken tussen de dag en de nacht. En ze zullen aanwijzingen zijn voor de mensen. Ook zullen ze zorgen voor seizoenen, dagen en jaren.",
+    "xhosa": "Wathi uThixo, Makubekho izikhanyiso esibhakabhakeni, ukuba zahlule imini kubusuku; kwaye makubekho imiqondiso namaxesha nemihla neminyaka.",
+    "icelandic": "Þá sagði Guð: „Verði ljós á hvelfingu himins til þess að greina dag frá nóttu. Þau skulu vera tákn til þess að marka tíðir, daga og ár",
+    "german": "Und Gott sprach: Es werden Lichter an der Feste des Himmels, die da scheiden Tag und Nacht und geben Zeichen, Zeiten, Tage und Jahre",
+    "tsonga": "Kutani Xikwembu xi ku: “Swo voninga a swi ve kona empfhukeni wa matilo, swi hambanyisa nhlekanhi ni vusiku, swi va swikombiso swa tinguva, ni masiku ni malembe,"
+  }
+},
+  {
+  "id": "15",
+  "translations": {
+    "afrikaans": "Die ligte in die hemeldak moet skyn op die aarde.' Dit het toe gebeur.",
+    "dutch": "De lichten moeten aan de hemel staan en licht geven op de aarde.' Wat Hij zei, gebeurde.",
+    "xhosa": "Mababe njengezikhanyiso esibhakabhakeni, zokukhanyisela ihlabathi; kwaye kwenzeka ngolu hlobo.",
+    "icelandic": "og þau skulu vera ljósgjafar á festingu himins til þess að bera jörðinni birtu.“ Og það varð svo.",
+    "german": "und seien Lichter an der Feste des Himmels, daß sie scheinen auf Erden. Und es geschah also.",
+    "tsonga": "swi tirha ku voninga empfhukeni wa matilo, swi voningela emisaveni.” Kutani swi va tano."
+  }
+},
+  {
+  "id": "16",
+  "translations": {
+    "afrikaans": "God het twee groot ligte gemaak, en ook die sterre. Die groot lig moes in die dag skyn, en die kleiner lig moes in die nag skyn.",
+    "dutch": "God maakte de twee grote lichten. Het grote licht moest overdag schijnen, het kleine licht 's nachts. Ook maakte Hij de sterren.",
+    "xhosa": "Wenza uThixo izikhanyiso ezikhulu zazibini; Isikhanyiso esikhulu ukuba silawule imini, nesikhanyiso esincinane ukuba silawule imini; Wenza neenkwenkwezi.",
+    "icelandic": "Guð gerði tvö stóru ljósin, stærra ljósið til að ráða degi og minna ljósið til að ráða nóttu, og einnig stjörnurnar.",
+    "german": "Und Gott machte zwei große Lichter: ein großes Licht, das den Tag regiere, und ein kleines Licht, das die Nacht regiere, dazu auch Sterne.",
+    "tsonga": "Xikwembu xi endla swo voninga swimbirhi leswikulu; xo voninga lexikulu ku fuma nhlekanhi, ni xo voninga lexitsongo ku fuma vusiku, xi endla na tona tinyeleti.Xikwembu xi swi veka empfhukeni wa matilo, swi ta voninga emisaveni,"
+  }
+},
+  {
+  "id": "17",
+  "translations": {
+    "afrikaans": "God het hierdie ligte in die hemeldak gesit om lig te gee op die aarde",
+    "dutch": "God zette de lichten aan de hemel om licht te geven op de aarde.",
+    "xhosa": "Wazibeka uThixo esibhakabhakeni ukuba zikhanyise emhlabeni;",
+    "icelandic": "Og Guð setti þau á festingu himinsins til þess að bera jörðinni birtu",
+    "german": "Und Gott setzte sie an die Feste des Himmels, daß sie schienen auf die Erde",
+    "tsonga": "Xikwembu xi swi veka empfhukeni wa matilo, swi ta voninga emisaveni,"
+  }
+},
+  {
+  "id": "18",
+  "translations": {
+    "afrikaans": "en om in die dag te skyn of in die nag te skyn. Hulle moes lig en donker van mekaar skei. God het gesien dit is goed.",
+    "dutch": "Ze moesten verschil maken tussen de dag en de nacht, en tussen licht en donker. En God zag dat het goed was.",
+    "xhosa": "nokuba zilawule imini nobusuku, zikwahlule ukukhanya nobumnyama. Wabona uThixo ukuba kulungile.",
+    "icelandic": "og ráða degi og nóttu og til að greina ljós frá myrkri. Og Guð sá að það var gott.",
+    "german": "und den Tag und die Nacht regierten und schieden Licht und Finsternis. Und Gott sah, daß es gut war.",
+    "tsonga": "ni ku fuma nhlekanhi ni vusiku, ni ku hambanyisa ku vonakala ni munyama; Xikwembu xi vona leswaku swi sasekile."
+  }
+},
+  {
+  "id": "19",
+  "translations": {
+    "afrikaans": "Dit het aand geword en daarna het dit oggend geword. Dit was die vierde dag.",
+    "dutch": "Toen werd het avond en weer ochtend: de vierde dag was voorbij.",
+    "xhosa": "Kwahlwa, kwasa ke ngomhla wesine.",
+    "icelandic": "Það varð kvöld og það varð morgunn, hinn fjórði dagur.",
+    "german": "Da ward aus Abend und Morgen der vierte Tag.",
+    "tsonga": "Kutani ku va madyambu, ku va nimixo, ri va siku ra vumune."
+  }
+},
+  {
+  "id": "20",
+  "translations": {
+    "afrikaans": "God het gesê: 'Daar moet baie diere in die water wees en daar moet voëls onder die hemeldak vlieg'.",
+    "dutch": "En God zei: 'Ik wil dat het water vol zit met dieren en dat er in de lucht boven de aarde vogels vliegen.'",
+    "xhosa": "Utsho uThixo ukuthi, Amanzi mawanyakazise imiphefumlo ephilileyo, neentaka eziphaphazelayo emazulwini;",
+    "icelandic": "Þá sagði Guð: „Vötnin verði kvik af lífverum og fuglar fljúgi yfir jörðinni undir hvelfingu himins.“",
+    "german": "Und Gott sprach: Es errege sich das Wasser mit webenden und lebendigen Tieren, und Gevögel fliege auf Erden unter der Feste des Himmels.",
+    "tsonga": "Kutani Xikwembu xi ku: “Mati a ma tale hi vunyingi bya leswi hanyaka, ni tinyanyana a ti hahe ehenhla ka misava, emahlweni ka mpfhuka wa matilo.”Xikwembu xi endla swiharhi leswikulu swa mati, ni leswi hanyaka hinkwaswo leswi fambaka leswi talaka ematini, hi tinxaka ta swona, ni leswi hahaka hinkwaswo hi tinxaka ta swona; Xikwembu xi vona leswaku swi sasekile."
+  }
+},
+  {
+  "id": "21",
+  "translations": {
+    "afrikaans": "God het die groot seediere gemaak, en alles wat in die see lewe. Hy het ook al die verskillende soorte voëls gemaak. God het gesien dit is goed.",
+    "dutch": "Toen maakte God de grote en kleine zeedieren. Het water krioelde ervan. Hij maakte alle dieren verschillend, allemaal verschillende soorten. Ook maakte Hij allerlei vogels, allemaal verschillende soorten. En God zag dat het goed was.",
+    "xhosa": "Wenza uThixo oominenga mikhulu, nayo yonke imiphefumlo ephilileyo enambuzelayo, awanyakazela ngayo amanzi ngohlobo lwayo, neentaka zonke ezinamaphiko ngohlobo lwazo. Wabona uThixo ukuba kulungile.",
+    "icelandic": "Og Guð skapaði hin stóru sjávardýr og alls kyns skepnur, sem lifa og hrærast og vötnin eru kvik af, og alla fleyga fugla eftir þeirra tegundum. Og Guð sá að það var gott.",
+    "german": "Und Gott schuf große Walfische und allerlei Getier, daß da lebt und webt, davon das Wasser sich erregte, ein jegliches nach seiner Art, und allerlei gefiedertes Gevögel, ein jegliches nach seiner Art. Und Gott sah, daß es gut war.",
+    "tsonga": "Xikwembu xi endla swiharhi leswikulu swa mati, ni leswi hanyaka hinkwaswo leswi fambaka leswi talaka ematini, hi tinxaka ta swona, ni leswi hahaka hinkwaswo hi tinxaka ta swona; Xikwembu xi vona leswaku swi sasekile."
+  }
+},
+  {
+  "id": "22",
+  "translations": {
+    "afrikaans": "God het die diere in die see en die voëls geseën. Hy het vir hulle gesê: 'Julle moet meer word, en die see moet vol diere wees. Daar moet ook baie voëls op die aarde wees.'",
+    "dutch": "God zegende al die dieren en zei: 'Krijg veel jongen, zodat er heel veel van jullie komen. De zee moet vol worden met zeedieren en de aarde moet vol worden met vogels.'",
+    "xhosa": "Wazisikelela uThixo, wathi, Qhamani, nande, niwazalise amanzi olwandle;",
+    "icelandic": "Guð blessaði þau og sagði: „Frjóvgist og fjölgið ykkur og fyllið vötn sjávarins og fuglum fjölgi á jörðinni.“",
+    "german": "Und Gott segnete sie und sprach: Seid fruchtbar und mehrt euch und erfüllt das Wasser im Meer; und das Gefieder mehre sich auf Erden.",
+    "tsonga": "Xikwembu xi swi katekisa, xi ku: “Tswalanani, mi andza, mi tata mati ya malwandle; ni tinyanyana a ti andze ehenhla ka misava.”"
+  }
+},
+  {
+  "id": "23",
+  "translations": {
+    "afrikaans": "Dit het aand geword en daarna het dit oggend geword. Dit was die vyfde dag.",
+    "dutch": "Toen werd het avond en weer ochtend: de vijfde dag was voorbij.",
+    "xhosa": "Kwahlwa, kwaza kwaba ngumhla wesihlanu ngengomso.",
+    "icelandic": "Það varð kvöld og það varð morgunn, hinn fimmti dagur.",
+    "german": "Da ward aus Abend und Morgen der fünfte Tag.",
+    "tsonga": "Kutani ku va madyambu, ku va nimixo; ri va siku ra vuntlhanu."
+  }
+},
+  {
+  "id": "24",
+  "translations": {
+    "afrikaans": "God het gesê: 'Daar moet baie soorte diere op die aarde wees – mak diere, diere wat kruip en wilde diere.' Dit het toe gebeur.",
+    "dutch": "En God zei: 'Ik wil dat er uit de aarde allerlei dieren ontstaan, allemaal verschillende soorten. Wilde dieren, vee, kruipende dieren, allemaal verschillende soorten.' Wat Hij zei, gebeurde.",
+    "xhosa": "Wathi uThixo, Umhlaba mawuphume imiphefumlo ephilileyo ngohlobo lwayo: izinto ezizitho zine, nezinambuzane, nezinto eziphilileyo zomhlaba ngohlobo lwazo. Kwaye kwenzeka ngolu hlobo.",
+    "icelandic": "Þá sagði Guð: „Jörðin leiði fram lifandi skepnur, hverja eftir sinni tegund, búfé, skriðdýr og villidýr, hvert eftir sinni tegund.“ Og það varð svo.",
+    "german": "Und Gott sprach: Die Erde bringe hervor lebendige Tiere, ein jegliches nach seiner Art: Vieh, Gewürm und Tiere auf Erden, ein jegliches nach seiner Art. Und es geschah also.",
+    "tsonga": "Kutani Xikwembu xi ku: “Misava a yi humese leswo hanya hi tinxaka ta swona, swifuwo, ni swikokovi, ni swiharhi swa misava hi tinxaka ta swona.” Kutani swi va tano."
+  }
+},
+  {
+  "id": "25",
+  "translations": {
+    "afrikaans": "God het die diere op die aarde gemaak, wilde diere, mak diere en diere wat kruip. God het gesien dit is goed.",
+    "dutch": "God maakte de wilde dieren, het vee en de kruipende dieren, allemaal verschillende soorten. En God zag dat het goed was.",
+    "xhosa": "Wenza uThixo izinto eziphilileyo zomhlaba ngohlobo lwazo, nezinto ezizitho zine ngohlobo lwazo, nezinto zonke ezinyakazelayo emhlabeni ngohlobo lwazo. Wabona uThixo ukuba kulungile.",
+    "icelandic": "Guð gerði villidýrin, hvert eftir sinni tegund, búfé eftir sinni tegund og hvers konar skriðdýr jarðarinnar eftir sinni tegund. Og Guð sá að það var gott.",
+    "german": "Und Gott machte die Tiere auf Erden, ein jegliches nach seiner Art, und das Vieh nach seiner Art, und allerlei Gewürm auf Erden nach seiner Art. Und Gott sah, daß es gut war.",
+    "tsonga": "Xikwembu xi endla swiharhi swa misava hi tinxaka ta swona ni swifuwo hi tinxaka ta swona, ni leswi kokovaka emisaveni hi tinxaka ta swona. Xikwembu xi vona leswaku swi sasekile."
+  }
+},
+  {
+  "id": "26",
+  "translations": {
+    "afrikaans": "God het gesê: 'Kom Ons maak 'n mens wat in ons plek kan regeer. Die mens moet hoof wees oor die visse in die see en oor die voëls in die lug. Hy moet ook hoof wees oor die mak diere en oor die hele aarde, en oor al die diere wat op die aarde kruip.'",
+    "dutch": "En God zei: 'Laten We mensen maken, mensen die op Ons lijken. Ze zullen heel erg op Ons lijken. Ze moeten zorgen voor de vissen in de zee, de vogels in de lucht, het vee, de kruipende dieren en voor de hele aarde.'",
+    "xhosa": "Wathi uThixo, Masenze abantu ngokomfanekiselo wethu ngokufana nathi, babe nobukhosi ezintlanzini zolwandle, nasezintakeni zezulu, nasezintweni ezizitho zine, nasezinambuzaneni zonke ezinambuzelayo ehlabathini.",
+    "icelandic": "Þá sagði Guð: „Vér viljum gera manninn eftir vorri mynd, líkan oss. Hann skal drottna yfir fiskum sjávarins, fuglum loftsins, búfénu, villidýrunum og allri jörðinni og öllum skriðdýrum sem skríða á jörðinni.“",
+    "german": "Und Gott sprach: Laßt uns Menschen machen, ein Bild, das uns gleich sei, die da herrschen über die Fische im Meer und über die Vögel unter dem Himmel und über das Vieh und über die ganze Erde und über alles Gewürm, das auf Erden kriecht.",
+    "tsonga": "Kutani Xikwembu xi ku: “A hi endleni munhu hi xifaniso xa hina a ta fana na hina; a ta fuma tinhlampfi ta lwandle, ni tinyanyana ta tilo, ni swifuwo, ni misava hinkwayo, ni swikokovi hinkwaswo leswi kokovaka emisaveni.”"
+  }
+},
+  {
+  "id": "27",
+  "translations": {
+    "afrikaans": "God het toe die mens gemaak om in sy plek te regeer. Hy het die mens gemaak om in sy plek hoof te wees. Hy het die mense so gemaak dat daar mans en vroue is.",
+    "dutch": "En God maakte de mens. Hij maakte hem zó, dat hij heel veel op Hem leek. De mens leek heel erg op Hem. Hij maakte een man en een vrouw.Wabasikelela uThixo, wathi kubo, Qhamani, nande, nihlale emhlabeni, niwulime; nobukhosi ezintlanzini zolwandle, nasezintakeni zezulu, nasezintweni zonke eziphilileyo ezinambuzelayo emhlabeni.",
+    "xhosa": "Wamdala ke uThixo umntu ngokomfanekiselo wakhe; wadala indoda nenkazana.",
+    "icelandic": "Og Guð skapaði manninn eftir sinni mynd. Hann skapaði hann eftir Guðs mynd. Hann skapaði þau karl og konu.",
+    "german": "Und Gott schuf den Menschen ihm zum Bilde, zum Bilde Gottes schuf er ihn; und schuf sie einen Mann und ein Weib.",
+    "tsonga": "Xikwembu xi endla munhu hi xifaniso xa xona. Xi n'wi endla a fana ni Xikwembu; xi endla wanuna ni wansati."
+  }
+},
+  {
+  "id": "28",
+  "translations": {
+    "afrikaans": "God het hulle geseën en vir hulle gesê: 'Julle moet baie kinders kry en die aarde vol mense maak. Julle moet hoof wees oor die aarde en julle moet regeer oor die visse in die see, oor die voëls in die lug en oor al die diere wat op die aarde beweeg.'",
+    "dutch": "God zegende hen en zei tegen hen: 'Krijg veel kinderen, zodat er heel veel mensen komen. Ga over de hele aarde wonen en heers over de aarde. Zorg voor de vissen in de zee, de vogels in de lucht en de kruipende dieren.",
+    "xhosa": "Wabasikelela uThixo, wathi kubo, Qhamani, nande, nihlale emhlabeni, niwulime; nobukhosi ezintlanzini zolwandle, nasezintakeni zezulu, nasezintweni zonke eziphilileyo ezinambuzelayo emhlabeni.",
+    "icelandic": "Guð blessaði þau. Og Guð sagði við þau: „Verið frjósöm, fjölgið ykkur og fyllið jörðina, gerið ykkur hana undirgefna og ríkið yfir fiskum sjávarins og fuglum himinsins og öllum dýrum sem hrærast á jörðinni.“",
+    "german": "Und Gott segnete sie und sprach zu ihnen: Seid fruchtbar und mehrt euch und füllt die Erde und macht sie euch untertan und herrscht über die Fische im Meer und über die Vögel unter dem Himmel und über alles Getier, das auf Erden kriecht.",
+    "tsonga": "Xikwembu xi va katekisa. Xi ku eka vona: “Tswalanani, mi andza, mi tata misava mi yi fuma, mi fuma ni tinhlampfi ta lwandle, ni tinyanyana ta tilo, ni swin'wana hinkwaswo leswi hanyaka emisaveni.”"
+  }
+},
+  {
+  "id": "29",
+  "translations": {
+    "afrikaans": "God het gesê: 'Ek gee nou vir julle al die plante wat saad dra op die hele aarde, en al die bome wat vrugte en saad dra. Dit is die kos wat julle mag eet.",
+    "dutch": "Jullie mogen eten van alle planten, bomen en vruchten.",
+    "xhosa": "Wathi uThixo, Yabonani, ndininika yonke imithi evelisa imbewu, esemhlabeni wonke, nemithi yonke evelisa iziqhamo, ethwala imbewu; mayibe kukutya kwakho.",
+    "icelandic": "Og Guð sagði: „Nú gef ég ykkur allar sáðjurtir jarðarinnar og öll aldintré sem bera ávöxt með fræi. Þau skulu vera ykkur til fæðu.",
+    "german": "Und Gott sprach: Seht da, ich habe euch gegeben allerlei Kraut, das sich besamt, auf der ganzen Erde und allerlei fruchtbare Bäume, die sich besamen, zu eurer Speise,",
+    "tsonga": "Xikwembu xi ku: “Maswivo, ndza mi nyika matsavu hinkwawo lama vekaka mbewu, lama nga ehenhla ka misava hinkwayo, ni murhi wun'wana ni wun'wana lowu nga ni mihandzu leyi vekaka mbewu swi va swakudya swa n'wina."
+  }
+},
+  {
+  "id": "30",
+  "translations": {
+    "afrikaans": "Die gras en die groen plante is kos vir al die wilde diere, vir die voëls en al die ander diere wat op die aarde lewe.' Dit het gebeur.",
+    "dutch": "Maar alle grote dieren, alle vogels en alle kruipende dieren mogen van het gras eten.' Dat gebeurde.",
+    "xhosa": "Kodwa zonke izinto eziphilileyo zehlabathi, neentaka zonke zezulu, nezinambuzane zonke ezisemhlabeni, ezihleli phezu kwazo, ndizinikele kuzo zonke imifuno ephuma kuyo ukuba zibe kukudla. Kwenzeke ngolu hlobo.",
+    "icelandic": "Og öllum dýrum jarðarinnar, öllum fuglum himinsins, öllum skriðdýrum jarðarinnar, öllu sem hefur lífsanda í sér, gef ég öll grös og jurtir til fæðu.“ Og það varð svo.",
+    "german": "und allem Getier auf Erden und allen Vögeln unter dem Himmel und allem Gewürm, das da lebt auf Erden, daß sie allerlei grünes Kraut essen. Und es geschah also.",
+    "tsonga": "Loko swi ri swiharhi hinkwaswo swa misava, ni tinyanyana hinkwato ta tilo, ni swilo swin'wana hinkwaswo leswi fambaka emisaveni, leswi nga ni ku hefemula loku hanyaka ka swona, ndzi swi nyikile byanyi byin'wana ni byin'wana bya rihlaza, swi va swakudya swa swona.” Kutani swi va tano."
+  }
+},
+  {
+  "id": "31",
+  "translations": {
+    "afrikaans": "God het toe gekyk na alles wat Hy gemaak het, en dit was baie goed. Dit het aand geword en daarna het dit oggend geword. Dit was die sesde dag.",
+    "dutch": "En God keek naar alles wat Hij gemaakt had en het was heel goed. Toen werd het avond en weer ochtend: de zesde dag was voorbij.",
+    "xhosa": "Wakukhangela uThixo konke akwenzileyo, nanko, ukuba kulungile kunene. Kwahlwa, kwasa ke ngomhla wesithandathu.",
+    "icelandic": "Og Guð leit allt sem hann hafði gert, og sjá, það var harla gott. Og það varð kvöld og það varð morgunn, hinn sjötti dagur.",
+    "german": "Und Gott sah alles an, was er gemacht hatte; und siehe da, es war sehr gut. Da ward aus Abend und Morgen der sechste Tag.",
+    "tsonga": "Xikwembu xi languta hinkwaswo leswi xi swi endleke, kutani maswivo, a swi ri swinene ngopfu. Kutani ku va madyambu, ku va nimixo, ri va siku ra ntlhanu na rin'we."
+  }
+}]

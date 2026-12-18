@@ -1,0 +1,38 @@
+{
+  "afrikaans": {
+    "family": "indo_european",
+    "sub-family": "germanic",
+    "Latitude": -33.9249,
+    "Longitude": 18.4241
+  },
+  "dutch": {
+    "family": "indo_european",
+    "sub-family": "germanic",
+    "Latitude": 52.1326,
+    "Longitude": 5.2913
+  },
+  "xhosa": {
+    "family": "bantu",
+    "sub-family": "northeast_bantu",
+    "Latitude": -32,
+    "Longitude": 27.4464
+  },
+  "icelandic": {
+    "family": "indo_european",
+    "sub-family": "germanic",
+    "Latitude": 64.9639,
+    "Longitude": -19.0212
+  },
+  "german": {
+    "family": "indo_european",
+    "sub-family": "germanic",
+    "Latitude": 51.1657,
+    "Longitude": 13.4050
+  },
+  "tsonga": {
+    "family": "bantu",
+    "sub-family": "southern_bantu",
+    "Latitude": -23.3089,
+    "Longitude": 30.71868
+  }
+}

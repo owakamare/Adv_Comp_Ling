@@ -1,0 +1,278 @@
+{
+  "run_1": {
+    "u1": {
+      "language": "German",
+      "group": "indo_european",
+      "rank": 2
+    },
+    "u2": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u3": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 4
+    },
+    "u4": {
+        "language": "Tsonga",
+      "group": "bantu",
+      "rank": 5
+    },
+    "u5": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 3
+    }
+  },
+
+  "run_2": {
+    "u6": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 5
+    },
+    "u7": {
+        "language": "German",
+      "group": "indo_european",
+      "rank": 2
+    },
+    "u8": {
+        "language": "Tsonga",
+      "group": "bantu",
+      "rank": 3
+    },
+    "u9": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 4
+    },
+    "u10": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 1
+    }
+  },
+
+  "run_3": {
+    "u11": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 2
+    },
+    "u12": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 2
+    },
+    "u13": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u14": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 2
+    },
+    "u15": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 1
+    }
+  },
+
+  "run_4": {
+    "u16": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 2
+    },
+    "u17": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u18": {
+        "language": "Icelandish",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u19": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 2
+    },
+    "u20": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 4
+    }
+  },
+
+  "run_5": {
+    "u21": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 5
+    },
+    "u22": {
+        "language": "Danish",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u23": {
+        "language": "Tswana",
+      "group": "bantu",
+      "rank": 4
+    },
+    "u24": {
+        "language": "Sotho",
+      "group": "bantu",
+      "rank": 3
+    },
+    "u25": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 2
+    }
+  },
+
+  "run_6": {
+    "u26": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 2
+    },
+    "u27": {
+        "language": "Sotho",
+      "group": "bantu",
+      "rank": 3
+    },
+    "u28": {
+        "language": "Tswana",
+      "group": "bantu",
+      "rank": 4
+    },
+    "u29": {
+        "language": "Danish",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u30": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 5
+    }
+  },
+
+  "run_7": {
+    "u31": {
+        "language": "Danish",
+      "group": "indo_european",
+      "rank": 2
+    },
+    "u32": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u33": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 5
+    },
+    "u34": {
+        "language": "Swedish",
+      "group": "bantu",
+      "rank": 1
+    },
+    "u35": {
+        "language": "Tswana",
+      "group": "bantu",
+      "rank": 4
+    }
+  },
+
+  "run_8": {
+    "u36": {
+        "language": "Tswana",
+      "group": "bantu",
+      "rank": 4
+    },
+    "u37": {
+        "language": "Swedish",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u38": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 5
+    },
+    "u39": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u40": {
+        "language": "Danish",
+      "group": "indo_european",
+      "rank": 2
+    }
+  },
+
+  "run_9": {
+    "u41": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u42": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u43": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u44": {
+        "language": "Afrikaans",
+      "group": "indo_european",
+      "rank": 3
+    },
+    "u45": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u46": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u47": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u48": {
+        "language": "Dutch",
+      "group": "indo_european",
+      "rank": 1
+    },
+    "u49": {
+        "language": "Xhosa",
+      "group": "bantu",
+      "rank": 4
+    },
+    "u50": {
+        "language": "German",
+      "group": "indo_european",
+      "rank": 2
+    }
+  }
+}
